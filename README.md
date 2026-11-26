@@ -1,3 +1,7 @@
+# Moved
+
+This repo has moved into https://github.com/BisonNine/agent
+
 # ctxengine — context engine for LLM agents
 
 This modile is the part of an AI assistant, or agent, that decides what the
